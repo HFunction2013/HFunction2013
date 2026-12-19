@@ -6,7 +6,7 @@
 <!-- 个人简介徽章 -->
 [![Profile Views](https://komarev.com/ghpvc/?username=HFunction2013&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/HFunction2013)
 [![GitHub User](https://img.shields.io/badge/HFunction2013-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HFunction2013)
-[![Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public+Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHFunction2013&color=21262d&labelColor=30363d)](https://github.com/HFunction2013?tab=repositories)
+[![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/HFunction2013&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=21262d&labelColor=30363d)](https://github.com/HFunction2013?tab=repositories)
 <br/>
 
 <!-- 社交链接 -->
